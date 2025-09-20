@@ -1,0 +1,53 @@
+:root {
+    --fs-xs: 12px;
+    --fs-sm: 16px;
+    --fs-base: 18px;
+    --fs-nr: 21px;
+    --fs-lg: 24px;
+    --fs-xl: 36px;
+    --fs-2xl: 46px;
+    --fs-3xl: 70px;
+    --color-cornflowerBlue: #458FF6;
+    --color-topaz: #7D7987;
+    --color-black: #000000;
+    --fw-l: 700;
+    --fw-xl: 900;
+}
+
+.fs-xs {
+    font-size: var(--fs-xs);
+}
+
+.color-topaz {
+    color: var(--color-topaz);
+}
+
+.color-cornflowerBlue {
+    color: var(--color-cornflowerBlue);
+}
+
+.fs-base {
+    font-size: var(--fs-base);
+}
+
+.fw-l {
+    font-weight: var(--fw-l);
+}
+
+.fw-xl {
+    font-weight: var(--fw-xl);
+}
+
+.color-black {
+    color: var(--color-black);
+}
+
+.d-flex {
+    display: flex;
+    gap: 10px;
+}
+
+.sp-btw {
+    display: flex;
+    justify-content: space-between;
+}

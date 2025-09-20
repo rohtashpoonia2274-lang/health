@@ -1,0 +1,227 @@
+/* navbar hover background color change */
+
+.webpages a {
+    position: relative;
+    z-index: 1;
+}
+
+.webpages span {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 100%;
+    background: linear-gradient(45deg, #458FF6, #33fffc);
+    border-radius: 10px;
+    transition: 0.5s;
+}
+
+.webpages a:nth-child(1):hover~span {
+    left: 0px;
+    width: 90px;
+}
+
+.webpages a:nth-child(2):hover~span {
+    left: 90px;
+    width: 130px;
+}
+
+.webpages a:nth-child(3):hover~span {
+    left: 230px;
+    width: 70px;
+}
+
+.webpages a:nth-child(4):hover~span {
+    left: 305px;
+    width: 130px;
+}
+
+.webpages a:nth-child(5):hover~span {
+    left: 440px;
+    width: 100px;
+}
+
+/* btton hover start */
+
+.my-button:after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 100%;
+    background-color: #45d6f6;
+    border-radius: 40px;
+    top: 0%;
+    right: 50%;
+    left: 50%;
+    z-index: 1;
+    transition-duration: 1s;
+}
+
+.my-button span {
+    z-index: 3;
+    position: relative;
+}
+
+.my-button:hover:after {
+    width: 100%;
+    left: 0%;
+}
+
+.my-button:hover span {
+    color: white;
+
+}
+
+/* webpades a tag hover scale */
+.webpages a {
+    transition: 0.5s;
+}
+
+.webpages a:hover {
+    transform: scale(1.1);
+    color: white;
+}
+
+/* logo animation */
+.logo {
+    transition: 0.5s;
+}
+
+.logo :hover {
+    transform: scale(1.2);
+}
+
+/* button size changes with scale */
+
+.my-button {
+    transition: 0.5s;
+}
+
+.my-button:hover {
+    transform: scale(1.1);
+}
+
+/* cards section hover */
+/* cards section button */
+.mybutton {
+    width: 200px;
+    height: 60px;
+    color: #458FF6;
+    background-color: white;
+    font-weight: bold;
+    font-size: 18px;
+    border: 1.4px solid #458FF6;
+    border-radius: 55px;
+    position: relative;
+    overflow: hidden;
+
+}
+
+.mybutton:after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(to right, #458FF6, rgb(75, 183, 223));
+    border-radius: 55px;
+    top: 0%;
+    left: 0%;
+    z-index: 1;
+    transition-duration: 1s;
+    transition: 0.5sec;
+}
+
+.mybutton:hover {
+    transform: scale(1.1);
+}
+
+.mybutton:hover:after {
+    width: 100%;
+}
+
+.mybutton span {
+    z-index: 3;
+    position: relative;
+}
+
+.mybutton:hover span {
+    color: white;
+    z-index: 3;
+    position: relative;
+}
+
+/* hover on cards */
+.firstcard {
+    transition: 0.5s;
+}
+
+.mybutton span {
+    z-index: 3;
+    position: relative;
+}
+
+.firstcard:hover {
+    transform: scale(1.15);
+}
+
+.servicesheading h2:hover {
+    transform: scale(1.1);
+}
+
+/* simple section button */
+
+.my_button::after {
+    content: "";
+    position: absolute;
+    background: linear-gradient(#458FF6, #45d6f6);
+    width: 0%;
+    height: 100%;
+    border-radius: 55px;
+    top: 0;
+    right: 0%;
+    z-index: 1;
+    transition-duration: 1s;
+}
+
+.my_button:hover {
+    transform: scale(1.1);
+}
+
+.my_button span {
+    z-index: 3;
+}
+
+.my_button:hover:after {
+    width: 100%;
+}
+
+.my_button:hover span {
+    color: white;
+    z-index: 3;
+    position: relative;
+}
+
+/* another card section hover */
+.cardarticle:hover {
+    transform: scale(0.9);
+}
+
+/* swiper section hover */
+.swipermain:hover {
+    transform: scale(0.9);
+}
+
+/* footer section hover effects */
+/* .footermain h3:hover {
+    transform: scale(1.15);
+} */
+
+.footermain li:hover {
+    text-decoration: underline;
+    text-decoration-color: #45d6f6;
+    /* border-bottom: 3px solid;
+    border-image: linear-gradient(to right, red, blue);
+    border-image-slice: 1; */
+    cursor: pointer;
+}
